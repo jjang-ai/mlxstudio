@@ -1,23 +1,23 @@
 {
-  "version": "1.6.87",
-  "url": "https://github.com/jjang-ai/mlxstudio/releases/download/v1.6.87/vMLX-1.6.87-tahoe-arm64.dmg",
-  "sha256": "55624e66fb6cb1eeba45ada584e6bf44c0e3913f35078c4d5d1342230ddfdf89",
-  "sha512": "9ocbS63pVm2z0l6/ksRZNigbdm2Cmb7MIK/Oqqrl3yzKy7u+09sC8iGVbBoTXVJGqeU8Qi3Nawen91SBncBVYQ==",
+  "version": "1.6.88",
+  "url": "https://github.com/jjang-ai/mlxstudio/releases/download/v1.6.88/vMLX-1.6.88-tahoe-arm64.dmg",
+  "sha256": "c6bfd5e9641080a415873eb6ae2622f958fbbf1956a084879a0e2d15191197b5",
+  "sha512": "8gNOGzxx/KzkwvN+WaHuHkpk3EQhtJhhPY9G7D41O2XTaMGIeCGBL2n7xMYcgYJIujgyYZHHbw8aWJIlEXlW1g==",
   "downloads": {
     "sequoia": {
       "minimumSystemVersion": "14.5.0",
-      "url": "https://github.com/jjang-ai/mlxstudio/releases/download/v1.6.87/vMLX-1.6.87-sequoia-arm64.dmg",
-      "bytes": 583339992,
-      "sha256": "5a8f2ad3c34f8d4c0e1229c85a5243d2158b55e14533083c112fc53d28e965a5",
-      "sha512": "QObUBgVUqogC6h2/j02iCfcK2AZlxq79hdk6tBuYw9aaRdrQ+XZhPEzDDWinu2C/4j4Erm78/S0lg/TzLZtvvg=="
+      "url": "https://github.com/jjang-ai/mlxstudio/releases/download/v1.6.88/vMLX-1.6.88-sequoia-arm64.dmg",
+      "bytes": 584926869,
+      "sha256": "9de74011623e5b6c8793805e1cd218447036a65e2b477b7139af951fa257f0b7",
+      "sha512": "DKxzvTcMyhaiwfTOTqs5JotXkQOnXhOLm/DuM9wQ+c13KrikM0FQCELJRp7oXC+H1K16Se2I+8jY3JzICX6ucg=="
     },
     "tahoe": {
       "minimumSystemVersion": "26.2.0",
-      "url": "https://github.com/jjang-ai/mlxstudio/releases/download/v1.6.87/vMLX-1.6.87-tahoe-arm64.dmg",
-      "bytes": 618735115,
-      "sha256": "55624e66fb6cb1eeba45ada584e6bf44c0e3913f35078c4d5d1342230ddfdf89",
-      "sha512": "9ocbS63pVm2z0l6/ksRZNigbdm2Cmb7MIK/Oqqrl3yzKy7u+09sC8iGVbBoTXVJGqeU8Qi3Nawen91SBncBVYQ=="
+      "url": "https://github.com/jjang-ai/mlxstudio/releases/download/v1.6.88/vMLX-1.6.88-tahoe-arm64.dmg",
+      "bytes": 621228196,
+      "sha256": "c6bfd5e9641080a415873eb6ae2622f958fbbf1956a084879a0e2d15191197b5",
+      "sha512": "8gNOGzxx/KzkwvN+WaHuHkpk3EQhtJhhPY9G7D41O2XTaMGIeCGBL2n7xMYcgYJIujgyYZHHbw8aWJIlEXlW1g=="
     }
   },
-  "notes": "# vMLX 1.6.87\n\n## Changes\n\n- Publish vMLX 1.6.86 updater manifest (`31cd5e63`)\n- feat: Phase 3 long-context kernels, Inkling-2 bundled DFlash2, ERNIE-5.5 MXFP4, and Hy4-flash runtime (`ad63fddf`)\n- feat(hy4): full VL+DFly2, per-tool-call streaming, reasoning effort, RAM/SSD cache, and Panel settings parity (`29b5cd70`)\n- fix(hy4): exact typed N-1 prompt-boundary snapshot, SSD L2 persistence/restart refault, and capabilities reasoning_efforts (`967288c9`)\n- fix(hy4): wire ModelConfig architecture_hints, update docs, and add v1.6.87 scoped prepackage schema (`46de373d`)\n- chore(release): bump vMLX to 1.6.87 (`87521711`)\n- fix(hy4): accept canonicalized <think>/</think> aliases during streaming reasoning parse (`ccf74f3f`)\n\n## Runtime provenance\n\n- vMLX source: `ccf74f3f720f15792f2c26ad3e01195f2977f3b0`\n- JANG runtime: `717de87c0122b9f030f3bf5ae3cbe7ec2267e8c0` (`jang 2.5.53`)\n- Tahoe/macOS 26 is the default build; Sequoia is the compatibility build.\n- Both DMGs are Developer ID signed, independently notarized, stapled, and Gatekeeper checked by the candidate workflow.\n\n## Downloads\n\n- **Tahoe**: `vMLX-1.6.87-tahoe-arm64.dmg`\n  - SHA-256: `55624e66fb6cb1eeba45ada584e6bf44c0e3913f35078c4d5d1342230ddfdf89`\n  - Size: `618735115` bytes\n- **Sequoia**: `vMLX-1.6.87-sequoia-arm64.dmg`\n  - SHA-256: `5a8f2ad3c34f8d4c0e1229c85a5243d2158b55e14533083c112fc53d28e965a5`\n  - Size: `583339992` bytes\n\n## Python distributions\n\n- Wheel: `vmlx-1.6.87-py3-none-any.whl` \u2014 SHA-256 `847dcc959211adb7efad403674f08f4041afea1446704c79696149bf2134ee48`\n- Source: `vmlx-1.6.87.tar.gz` \u2014 SHA-256 `0e4ae6e064c33fa0a8c719348e49e18c4b50101c8dbe7e6fb7a8f594f98b459a`"
+  "notes": "# vMLX 1.6.88\n\n## Changes\n\n- Publish vMLX 1.6.87 updater manifest (`8a7ea7b2`)\n- Integrate Lyber HY4 DFly2 decoding and durable tool-turn caches (`7119fdf7`)\n- Expose HY4 thinking controls for its native template dialect (`6a0f8f62`)\n- Support packed HY4 JANGHT attention and accelerated greedy DFly2 (`b6d4f002`)\n- feat(fp8): wide FP8/FP8-attn/mixed FP8+MXFP4/NVFP4 detection, MLX PR #5017 NAX backend & upstream sync-check (`f19f4413`)\n- feat(fp8-kv): native E4M3FN FP8 KV cache, fused Metal SDPA, BatchFp8KVCache, SSD delta chains & Electron UI parity (`f130c9fa`)\n- perf(prefill,mtp): backbone-only chunked prefill, per-chunk cache eval, tight-RAM ceiling & zero-regex VL Native Adaptive MTP (`159b199c`)\n- perf(hy4,dflash2,fp8): single-pass bit-exact HY4 verify, zero-RAM DFly2 correction, NAX latent attn & universal DFlash2 Metal fusions (`c6bb3811`)\n- feat(runtime): MLX 0.33 row-exact MultiLinear/QMV, HY4 4.3x M5 Ultra verify, mixed MXFP8+affine & FP8Embedding (`f649cf97`)\n- Reserve visible answer tokens during HY4 speculative reasoning (`79e107f8`)\n- Release unused HY4 cache graphs and report Metal exhaustion (`d22bd13f`)\n- Honor target stop tokens at the HY4 reasoning boundary (`85da051c`)\n- chore(release): harden HY4/API/FP8 parity, sync MLX #5017 NAX wheels, and bump vMLX to 1.6.88 (`0dfcfe65`)\n- fix(bundle): widen pre-staged mflux 0.23.0 Darwin MLX ceiling for MLX 0.33.x (`23eefdf0`)\n\n## Runtime provenance\n\n- vMLX source: `23eefdf015d57e3a920c3becd928f146959964dc`\n- JANG runtime: `717de87c0122b9f030f3bf5ae3cbe7ec2267e8c0` (`jang 2.5.53`)\n- Tahoe/macOS 26 is the default build; Sequoia is the compatibility build.\n- Both DMGs are Developer ID signed, independently notarized, stapled, and Gatekeeper checked by the candidate workflow.\n\n## Downloads\n\n- **Tahoe**: `vMLX-1.6.88-tahoe-arm64.dmg`\n  - SHA-256: `c6bfd5e9641080a415873eb6ae2622f958fbbf1956a084879a0e2d15191197b5`\n  - Size: `621228196` bytes\n- **Sequoia**: `vMLX-1.6.88-sequoia-arm64.dmg`\n  - SHA-256: `9de74011623e5b6c8793805e1cd218447036a65e2b477b7139af951fa257f0b7`\n  - Size: `584926869` bytes\n\n## Python distributions\n\n- Wheel: `vmlx-1.6.88-py3-none-any.whl` \u2014 SHA-256 `86c4622ffae61b7839d69732d36215b5b5df7f9f1b1fe03ae69181c02dc29ccf`\n- Source: `vmlx-1.6.88.tar.gz` \u2014 SHA-256 `1f15809159bc03a3fc45481429158d2abe39057581798065748c01a98fdb53b3`"
 }
