@@ -1,23 +1,23 @@
 {
-  "version": "1.6.89",
-  "url": "https://github.com/jjang-ai/mlxstudio/releases/download/v1.6.89/vMLX-1.6.89-tahoe-arm64.dmg",
-  "sha256": "a3db9c8972f302d14781d6dbf4d6735df14bbafd350397c82696ea501f34ced0",
-  "sha512": "pazPESViVEatWqcvbFiAdCt1aJxiZ4Q/2i9hkPR3D/HmM6mofgzJhpB3lcUtjzyJRhLgihNssJKGTrLNpuvv1Q==",
+  "version": "1.6.90",
+  "url": "https://github.com/jjang-ai/mlxstudio/releases/download/v1.6.90/vMLX-1.6.90-tahoe-arm64.dmg",
+  "sha256": "da2455db66b6a73a89d08d275a5b5a5eb23570f9ea056a47a5163b58b5288a3b",
+  "sha512": "BxTZuyoJJ0JorjUWs9XMbBncNTgbkoUU1Jnr4lOEodBfsuoDQzpdGG+q3hM9V2WbSvzWGQFhXTLItoBkuGlbzg==",
   "downloads": {
     "sequoia": {
       "minimumSystemVersion": "14.5.0",
-      "url": "https://github.com/jjang-ai/mlxstudio/releases/download/v1.6.89/vMLX-1.6.89-sequoia-arm64.dmg",
-      "bytes": 585538627,
-      "sha256": "bac50cf491d0c59763c7fe73a8f02e97b5483a4c78edf56e218ab11640e50d0a",
-      "sha512": "LEPQgRo7LKpcoset2uh615IA3K8ceB8Iq8QoKctdrG0OFiO4nwAFr7z56xLXY/9mmXGfIAns6/VlphZX0j9gIg=="
+      "url": "https://github.com/jjang-ai/mlxstudio/releases/download/v1.6.90/vMLX-1.6.90-sequoia-arm64.dmg",
+      "bytes": 585313740,
+      "sha256": "ac44a0d45ed72f25e612a71a981b73e0ac91e73f04d48f028fb1449230fad514",
+      "sha512": "3ETbh2eyIi5P0aox+I4xqSeJs1LYeSfloRza85qTSTbRU1i2XjG/qlgWQjEZBq0RQTWxyobOQlBR81xhIjoyyw=="
     },
     "tahoe": {
       "minimumSystemVersion": "26.2.0",
-      "url": "https://github.com/jjang-ai/mlxstudio/releases/download/v1.6.89/vMLX-1.6.89-tahoe-arm64.dmg",
-      "bytes": 621605366,
-      "sha256": "a3db9c8972f302d14781d6dbf4d6735df14bbafd350397c82696ea501f34ced0",
-      "sha512": "pazPESViVEatWqcvbFiAdCt1aJxiZ4Q/2i9hkPR3D/HmM6mofgzJhpB3lcUtjzyJRhLgihNssJKGTrLNpuvv1Q=="
+      "url": "https://github.com/jjang-ai/mlxstudio/releases/download/v1.6.90/vMLX-1.6.90-tahoe-arm64.dmg",
+      "bytes": 621780606,
+      "sha256": "da2455db66b6a73a89d08d275a5b5a5eb23570f9ea056a47a5163b58b5288a3b",
+      "sha512": "BxTZuyoJJ0JorjUWs9XMbBncNTgbkoUU1Jnr4lOEodBfsuoDQzpdGG+q3hM9V2WbSvzWGQFhXTLItoBkuGlbzg=="
     }
   },
-  "notes": "# vMLX 1.6.89\n\n## Changes\n\n- Support learned HY4 reasoning and answer transitions (`ea5ec08a`)\n- Publish vMLX 1.6.88 updater manifest (`beaf1822`)\n- docs(credits): credit hornsan1 as co-owner and core contributor across repo and app (`ed5b9be0`)\n- fix(scheduler): preserve sparse indexer caches under KV cache quantization (`67b626cf`)\n- feat(ling3,security,cache): harden README/IPC boundaries, add native Ling-3.2-Air VL+MTP runtime, and default per-tool-call SSD caching (`a718aad6`)\n- fix(template): fold system/developer messages when chat template rejects them (`1b2e53dc`)\n- feat(ergo): add Amazon Ergo JANGHT runtime, Metal decode/verify kernels, DSpark target, and parsers (`bfbc848b`)\n- Release 1.6.89: Qwen4 megakernels, 128GB & multi-batch speedups, M1-M4/ANE parity, and cache-lifecycle fixes (`80b97be2`)\n- chore(release): add v1.6.89 scoped prepackage schema and sync uv.lock version (`1b76faba`)\n- test(registry): include registered ergo reasoning and tool parsers in comprehensive checks (`e43588d0`)\n\n## Runtime provenance\n\n- vMLX source: `e43588d0ed969fdb281baac5bd326ad8f640f422`\n- JANG runtime: `717de87c0122b9f030f3bf5ae3cbe7ec2267e8c0` (`jang 2.5.53`)\n- Tahoe/macOS 26 is the default build; Sequoia is the compatibility build.\n- Both DMGs are Developer ID signed, independently notarized, stapled, and Gatekeeper checked by the candidate workflow.\n\n## Downloads\n\n- **Tahoe**: `vMLX-1.6.89-tahoe-arm64.dmg`\n  - SHA-256: `a3db9c8972f302d14781d6dbf4d6735df14bbafd350397c82696ea501f34ced0`\n  - Size: `621605366` bytes\n- **Sequoia**: `vMLX-1.6.89-sequoia-arm64.dmg`\n  - SHA-256: `bac50cf491d0c59763c7fe73a8f02e97b5483a4c78edf56e218ab11640e50d0a`\n  - Size: `585538627` bytes\n\n## Python distributions\n\n- Wheel: `vmlx-1.6.89-py3-none-any.whl` \u2014 SHA-256 `f29ebca34534e7fb8bf609b7373703eb765709d96f219f44244b8dec9b8c24dc`\n- Source: `vmlx-1.6.89.tar.gz` \u2014 SHA-256 `65f65c6a541b35274b28fa8554370d08e33a3dca6813e35ec85df65f7c4edf8c`"
+  "notes": "# vMLX 1.6.90\n\n## Changes\n\n- Publish vMLX 1.6.89 updater manifest (`ed0253f1`)\n- Release 1.6.90: cross-family Metal megakernels, 4.2x Gemma4 & 1.58x Allosaurus speedups, Mamba-2/KDA/Engram/VL fusions, proactive SSD eviction, and 4-door smart-swap parity (`b20fd65d`)\n- fix(cache,metal): restore per-block atomic SQLite commit, remove KVCache.reserve collision, and align Metal 2.4 runtime bounds (`281f1297`)\n\n## Runtime provenance\n\n- vMLX source: `281f1297c9e82dd00586c13057407f64e757c019`\n- JANG runtime: `717de87c0122b9f030f3bf5ae3cbe7ec2267e8c0` (`jang 2.5.53`)\n- Tahoe/macOS 26 is the default build; Sequoia is the compatibility build.\n- Both DMGs are Developer ID signed, independently notarized, stapled, and Gatekeeper checked by the candidate workflow.\n\n## Downloads\n\n- **Tahoe**: `vMLX-1.6.90-tahoe-arm64.dmg`\n  - SHA-256: `da2455db66b6a73a89d08d275a5b5a5eb23570f9ea056a47a5163b58b5288a3b`\n  - Size: `621780606` bytes\n- **Sequoia**: `vMLX-1.6.90-sequoia-arm64.dmg`\n  - SHA-256: `ac44a0d45ed72f25e612a71a981b73e0ac91e73f04d48f028fb1449230fad514`\n  - Size: `585313740` bytes\n\n## Python distributions\n\n- Wheel: `vmlx-1.6.90-py3-none-any.whl` \u2014 SHA-256 `b2174afb940b004ec6217b522baca86c29a67a67f789e93b5043d67dbe9c3dd0`\n- Source: `vmlx-1.6.90.tar.gz` \u2014 SHA-256 `023403e71ed565dc87245911a2d94d0cb7b13d994e994d0186651e1ff2f5d0d9`"
 }
